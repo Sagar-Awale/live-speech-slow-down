@@ -1,0 +1,11 @@
+{
+  "name": "live-speech-slow-down",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time on-device speech slow-down engine that stretches speech and shortens pauses without falling behind.",
+  "scripts": {
+    "demo": "node demo/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
